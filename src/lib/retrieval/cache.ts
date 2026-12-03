@@ -6,6 +6,10 @@
  *
  * Respects Wikimedia API rate-limiting best practices; cache prevents repeated
  * hits during development.
+ *
+ * DEPLOY PATCH (post-hackathon disclosure): cache-directory creation is
+ * fail-soft so the pipeline also runs on read-only filesystems (e.g. Vercel);
+ * caching silently degrades to "no cache" there.
  */
 
 import fs from "fs";
@@ -15,10 +19,15 @@ const CACHE_DIR = path.join(process.cwd(), ".cache", "api-responses");
 
 /**
  * Ensure cache directory exists. Safe to call multiple times.
+ * Never throws — the cache is optional (read-only filesystems like Vercel).
  */
 export function ensureCacheDir(): void {
-  if (!fs.existsSync(CACHE_DIR)) {
-    fs.mkdirSync(CACHE_DIR, { recursive: true });
+  try {
+    if (!fs.existsSync(CACHE_DIR)) {
+      fs.mkdirSync(CACHE_DIR, { recursive: true });
+    }
+  } catch {
+    // Read-only filesystem (e.g. Vercel serverless): skip caching silently.
   }
 }
 
@@ -64,5 +73,6 @@ export function writeCache<T = unknown>(key: string, data: T): void {
  * Check if cache entry exists without reading it.
  */
 export function cacheExists(key: string): boolean {
-  return fs.existsSync(cacheFilePath(key));
+  const filePath = cacheFilePath(key);
+  return fs.existsSync(filePath);
 }
