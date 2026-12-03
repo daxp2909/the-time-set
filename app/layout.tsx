@@ -14,7 +14,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      {/* Browser extensions (e.g., Bitwarden) inject bis_ attributes — not an app bug. */}
+      <body className="antialiased" suppressHydrationWarning>{children}</body>
     </html>
   );
 }

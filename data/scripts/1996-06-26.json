@@ -1,0 +1,82 @@
+{
+  "date": "1996-06-26",
+  "generated_at": "2024-12-01T00:00:00.000Z",
+  "_note": "Seed script authored from evidence text. Run GET /api/script/1996-06-26 to regenerate via LLM once GROQ_API_KEY is set. Coverage gate active — zero year-matched events.",
+  "script": [
+    {
+      "segment": "COLD_OPEN",
+      "line": "Good evening. This is Wednesday, June 26th, 1996.",
+      "evidence_ids": []
+    },
+    {
+      "segment": "COLD_OPEN",
+      "line": "This was a quieter day in the historical record for 1996.",
+      "evidence_ids": []
+    },
+    {
+      "segment": "WEATHER",
+      "line": "Historical weather reconstruction for Surat, ERA5 reanalysis: a reconstructed high of 31.3 degrees Celsius, low of 27.3, with 0.3 millimetres of precipitation.",
+      "evidence_ids": ["WEATHER-001"]
+    },
+    {
+      "segment": "ANNIVERSARY",
+      "line": "Through the annals of June 26th through history: Princess Alexia of the Netherlands, and Mikey Williams, an American basketball player, share this date.",
+      "evidence_ids": ["ANNIV-001", "ANNIV-002"]
+    },
+    {
+      "segment": "ANNIVERSARY",
+      "line": "Also through the annals of June 26th: Joe Doering, an American professional wrestler born in 1982, and Carolyn McCarthy, an American nurse and politician born in 1944.",
+      "evidence_ids": ["ANNIV-003", "ANNIV-004"]
+    },
+    {
+      "segment": "SIGN_OFF",
+      "line": "That is our broadcast for this evening. Good night.",
+      "evidence_ids": []
+    }
+  ],
+  "validation_report": {
+    "total_lines": 6,
+    "supported": 6,
+    "rejected": 0,
+    "refusals": 0,
+    "support_rate": 1.0
+  },
+  "line_validations": [
+    {
+      "line": "Good evening. This is Wednesday, June 26th, 1996.",
+      "evidence_ids": [],
+      "status": "supported",
+      "reasons": []
+    },
+    {
+      "line": "This was a quieter day in the historical record for 1996.",
+      "evidence_ids": [],
+      "status": "supported",
+      "reasons": []
+    },
+    {
+      "line": "Historical weather reconstruction for Surat, ERA5 reanalysis: a reconstructed high of 31.3 degrees Celsius, low of 27.3, with 0.3 millimetres of precipitation.",
+      "evidence_ids": ["WEATHER-001"],
+      "status": "supported",
+      "reasons": []
+    },
+    {
+      "line": "Through the annals of June 26th through history: Princess Alexia of the Netherlands, and Mikey Williams, an American basketball player, share this date.",
+      "evidence_ids": ["ANNIV-001", "ANNIV-002"],
+      "status": "supported",
+      "reasons": []
+    },
+    {
+      "line": "Also through the annals of June 26th: Joe Doering, an American professional wrestler born in 1982, and Carolyn McCarthy, an American nurse and politician born in 1944.",
+      "evidence_ids": ["ANNIV-003", "ANNIV-004"],
+      "status": "supported",
+      "reasons": []
+    },
+    {
+      "line": "That is our broadcast for this evening. Good night.",
+      "evidence_ids": [],
+      "status": "supported",
+      "reasons": []
+    }
+  ]
+}

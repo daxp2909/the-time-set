@@ -1,0 +1,24 @@
+{
+  "date": "1969-07-20",
+  "generated_at": "2024-12-01T00:00:00.000Z",
+  "script": [
+    {
+      "segment": "COLD_OPEN",
+      "line": "Good evening. This is Sunday, July 20th, 1969.",
+      "evidence_ids": []
+    },
+    {
+      "segment": "STORY",
+      "line": "The Football War between Honduras and El Salvador ended today with a cease-fire, after more than 50,000 casualties in six days of fighting.",
+      "evidence_ids": ["EVENT-002"]
+    }
+  ],
+  "validation_report": {
+    "total_lines": 2,
+    "supported": 1,
+    "rejected": 1,
+    "refusals": 0,
+    "support_rate": 0.5
+  },
+  "line_validations": []
+}

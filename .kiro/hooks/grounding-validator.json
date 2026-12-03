@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Grounding Validator",
+      "trigger": "PostFileSave",
+      "description": "Runs the deterministic validator over any script saved to data/scripts/ and reports violations against the matching fact-card evidence.",
+      "matcher": "data/scripts/.*\\.json$",
+      "action": {
+        "type": "agent",
+        "prompt": "A file under data/scripts/ was just saved. Run the grounding validator over it:\n1. Read the saved script file (the path is in the hook context).\n2. Find the matching fact-card file at data/fact-cards/{date}.json (the date is the filename stem).\n3. For each script line, call validateLine() from src/lib/script/validator.ts against the fact cards.\n4. Report any lines whose status is 'rejected', including the reasons. If all lines pass, say so briefly.\nDo NOT modify any files — this is a read-only audit hook."
+      }
+    }
+  ]
+}
