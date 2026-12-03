@@ -1,0 +1,146 @@
+{
+  "target_date": "1996-03-14",
+  "city": "Surat",
+  "year_filtered_event_count": 0,
+  "coverage_gate_triggered": true,
+  "coverage_note": "COVERAGE GATE TRIGGERED: only 0 year-matched events (< 4) — anniversary feeds added; broadcast runs in 'quiet day' mode rather than padding with invention.",
+  "fact_cards": [
+    {
+      "id": "ANNIV-001",
+      "type": "birth",
+      "event": "Abby Ryder Fortson, American actress",
+      "event_date": "1996-03-14",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (births feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Abby_Ryder_Fortson",
+      "evidence": [
+        "Abby Ryder Fortson, American actress"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1996-03-14 (birth).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:56.032346+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-002",
+      "type": "birth",
+      "event": "Nico Mannion, Italian-American basketball player",
+      "event_date": "1996-03-14",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (births feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Nico_Mannion",
+      "evidence": [
+        "Nico Mannion, Italian-American basketball player"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1996-03-14 (birth).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:56.032371+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-003",
+      "type": "death",
+      "event": "Alan Simpson, United States senator from Wyoming (born 1931)",
+      "event_date": "1996-03-14",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (deaths feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Alan_Simpson_(American_politician)",
+      "evidence": [
+        "Alan Simpson, United States senator from Wyoming (born 1931)"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1996-03-14 (death).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:56.035096+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-004",
+      "type": "death",
+      "event": "Scott Hall, American wrestler (born 1958)",
+      "event_date": "1996-03-14",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (deaths feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Scott_Hall",
+      "evidence": [
+        "Scott Hall, American wrestler (born 1958)"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1996-03-14 (death).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:56.035117+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "WEATHER-001",
+      "type": "weather",
+      "event": "Historical weather reconstruction for Surat on 1996-03-14",
+      "event_date": "1996-03-14",
+      "source_tier": "B",
+      "source": "Open-Meteo Historical Weather API — ERA5/ERA5-Land reanalysis (model-based reconstruction, NOT direct station observations)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "evidence": [
+        "Reconstructed daily max 34.7 C, min 23.7 C, precipitation 0.0 mm"
+      ],
+      "provenance_meta": {
+        "dataset": "ERA5/ERA5-Land via Open-Meteo archive API",
+        "latitude": 21.17,
+        "longitude": 72.83,
+        "timezone": "Asia/Kolkata",
+        "units": {
+          "temperature": "C",
+          "precipitation": "mm"
+        },
+        "disclaimer": "Reanalysis estimate; must be presented as a reconstruction, never as a station measurement."
+      },
+      "permitted_claims": [
+        "Report the reconstructed values exactly as retrieved.",
+        "State that the values are a model-based reanalysis estimate."
+      ],
+      "forbidden_claims": [
+        "Present values as direct station observations.",
+        "Invent conditions (wind, sky, humidity) not in the API response."
+      ],
+      "confidence": "medium (reanalysis)",
+      "retrieved_at": "2026-12-03T06:03:56.655487+00:00"
+    }
+  ]
+}

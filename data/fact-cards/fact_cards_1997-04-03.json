@@ -1,0 +1,173 @@
+{
+  "target_date": "1997-04-03",
+  "city": "Surat",
+  "year_filtered_event_count": 1,
+  "coverage_gate_triggered": true,
+  "coverage_note": "COVERAGE GATE TRIGGERED: only 1 year-matched events (< 4) — anniversary feeds added; broadcast runs in 'quiet day' mode rather than padding with invention.",
+  "fact_cards": [
+    {
+      "id": "EVENT-001",
+      "type": "event",
+      "event": "The Thalit massacre begins in Algeria; all but one of the 53 inhabitants of Thalit are killed by guerrillas.",
+      "event_date": "1997-04-03",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API + article summary (Thalit_massacre)",
+      "source_url": "https://en.wikipedia.org/wiki/Thalit_massacre",
+      "evidence": [
+        "The Thalit massacre begins in Algeria; all but one of the 53 inhabitants of Thalit are killed by guerrillas.",
+        "Wikipedia article summary: The Thalit massacre took place in Thalit village, some 70 km from Algiers, on April 3–4, 1997 during the Algerian Civil War. Fifty-two out of the 53 inhabitants were killed by having their throats cut during a 12-hour rampage. The homes of the villagers were burned down afterward. The attack was attributed to \"Islamist guerrillas\", thought to be affiliated with the Armed Islamic Group."
+      ],
+      "permitted_claims": [
+        "The event as stated is recorded for 1997-04-03.",
+        "Details explicitly present in the evidence excerpts above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "high",
+      "retrieved_at": "2026-12-03T06:10:58.283471+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0 — attribution required; adapted text must remain share-alike. Facts are not copyrightable; scripts must be rewritten, not copied."
+    },
+    {
+      "id": "ANNIV-002",
+      "type": "birth",
+      "event": "Chanel Harris-Tavita, New Zealand-Samoan rugby league player",
+      "event_date": "1997-04-03",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (births feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Chanel_Harris-Tavita",
+      "evidence": [
+        "Chanel Harris-Tavita, New Zealand-Samoan rugby league player"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1997-04-03 (birth).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:11:02.427652+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-003",
+      "type": "birth",
+      "event": "Paris Jackson, American actress, model and singer",
+      "event_date": "1997-04-03",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (births feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Paris_Jackson",
+      "evidence": [
+        "Paris Jackson, American actress, model and singer"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1997-04-03 (birth).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:11:02.427680+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-004",
+      "type": "death",
+      "event": "Fred Curry, Lebanese-American professional wrestler (born 1941)",
+      "event_date": "1997-04-03",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (deaths feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Fred_Curry",
+      "evidence": [
+        "Fred Curry, Lebanese-American professional wrestler (born 1941)"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1997-04-03 (death).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:11:04.340735+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-005",
+      "type": "death",
+      "event": "Theodore McCarrick, American former cardinal (born 1930)",
+      "event_date": "1997-04-03",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (deaths feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Theodore_McCarrick",
+      "evidence": [
+        "Theodore McCarrick, American former cardinal (born 1930)"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1997-04-03 (death).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:11:04.340756+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "WEATHER-001",
+      "type": "weather",
+      "event": "Historical weather reconstruction for Surat on 1997-04-03",
+      "event_date": "1997-04-03",
+      "source_tier": "B",
+      "source": "Open-Meteo Historical Weather API — ERA5/ERA5-Land reanalysis (model-based reconstruction, NOT direct station observations)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "evidence": [
+        "Reconstructed daily max 29.3 C, min 22.1 C, precipitation 0.0 mm"
+      ],
+      "provenance_meta": {
+        "dataset": "ERA5/ERA5-Land via Open-Meteo archive API",
+        "latitude": 21.17,
+        "longitude": 72.83,
+        "timezone": "Asia/Kolkata",
+        "units": {
+          "temperature": "C",
+          "precipitation": "mm"
+        },
+        "disclaimer": "Reanalysis estimate; must be presented as a reconstruction, never as a station measurement."
+      },
+      "permitted_claims": [
+        "Report the reconstructed values exactly as retrieved.",
+        "State that the values are a model-based reanalysis estimate."
+      ],
+      "forbidden_claims": [
+        "Present values as direct station observations.",
+        "Invent conditions (wind, sky, humidity) not in the API response."
+      ],
+      "confidence": "medium (reanalysis)",
+      "retrieved_at": "2026-12-03T06:11:05.265391+00:00"
+    }
+  ]
+}

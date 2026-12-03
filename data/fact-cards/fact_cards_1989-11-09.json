@@ -1,0 +1,173 @@
+{
+  "target_date": "1989-11-09",
+  "city": "Surat",
+  "year_filtered_event_count": 1,
+  "coverage_gate_triggered": true,
+  "coverage_note": "COVERAGE GATE TRIGGERED: only 1 year-matched events (< 4) — anniversary feeds added; broadcast runs in 'quiet day' mode rather than padding with invention.",
+  "fact_cards": [
+    {
+      "id": "EVENT-001",
+      "type": "event",
+      "event": "Cold War: Fall of the Berlin Wall: East Germany opens checkpoints in the Berlin Wall, allowing its citizens to travel to West Berlin.",
+      "event_date": "1989-11-09",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API + article summary (Fall_of_the_Berlin_Wall)",
+      "source_url": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+      "evidence": [
+        "Cold War: Fall of the Berlin Wall: East Germany opens checkpoints in the Berlin Wall, allowing its citizens to travel to West Berlin.",
+        "Wikipedia article summary: The fall of the Berlin Wall along with the fall of the inner German border occurred after a Politburo press conference on 9 November 1989 prematurely announce that East Germans could travel without restrictions after, in the decades before, hundreds had been killed by Border Troops of the German Democratic Republic when trying to sneak through the Iron Curtain."
+      ],
+      "permitted_claims": [
+        "The event as stated is recorded for 1989-11-09.",
+        "Details explicitly present in the evidence excerpts above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "high",
+      "retrieved_at": "2026-12-03T06:03:47.188396+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0 — attribution required; adapted text must remain share-alike. Facts are not copyrightable; scripts must be rewritten, not copied."
+    },
+    {
+      "id": "ANNIV-002",
+      "type": "birth",
+      "event": "Prithvi Shaw, Indian cricketer",
+      "event_date": "1989-11-09",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (births feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Prithvi_Shaw",
+      "evidence": [
+        "Prithvi Shaw, Indian cricketer"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1989-11-09 (birth).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:47.192275+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-003",
+      "type": "birth",
+      "event": "Momo Hirai, Japanese dancer and singer",
+      "event_date": "1989-11-09",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (births feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Momo_(singer)",
+      "evidence": [
+        "Momo Hirai, Japanese dancer and singer"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1989-11-09 (birth).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:47.192296+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-004",
+      "type": "death",
+      "event": "Bobby Allison, American race car driver and businessman (born 1937)",
+      "event_date": "1989-11-09",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (deaths feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Bobby_Allison",
+      "evidence": [
+        "Bobby Allison, American race car driver and businessman (born 1937)"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1989-11-09 (death).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:47.194847+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "ANNIV-005",
+      "type": "death",
+      "event": "Lou Donaldson, American saxophonist (born 1926)",
+      "event_date": "1989-11-09",
+      "source_tier": "B",
+      "source": "Wikipedia On This Day API (deaths feed)",
+      "source_url": "https://en.wikipedia.org/wiki/Lou_Donaldson",
+      "evidence": [
+        "Lou Donaldson, American saxophonist (born 1926)"
+      ],
+      "permitted_claims": [
+        "The person as stated is recorded for 1989-11-09 (death).",
+        "Details explicitly present in the evidence excerpt above."
+      ],
+      "forbidden_claims": [
+        "Casualty, injury, or monetary figures not present in the evidence",
+        "Eyewitness accounts or quotes not in the evidence",
+        "Descriptions of public reaction not supported by sources",
+        "Exact times, durations, or magnitudes not stated in the evidence",
+        "Any event, person, or place not present in the fact cards"
+      ],
+      "confidence": "medium",
+      "retrieved_at": "2026-12-03T06:03:47.194864+00:00",
+      "license_note": "Wikipedia text: CC BY-SA 4.0."
+    },
+    {
+      "id": "WEATHER-001",
+      "type": "weather",
+      "event": "Historical weather reconstruction for Surat on 1989-11-09",
+      "event_date": "1989-11-09",
+      "source_tier": "B",
+      "source": "Open-Meteo Historical Weather API — ERA5/ERA5-Land reanalysis (model-based reconstruction, NOT direct station observations)",
+      "source_url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "evidence": [
+        "Reconstructed daily max 32.9 C, min 22.8 C, precipitation 0.0 mm"
+      ],
+      "provenance_meta": {
+        "dataset": "ERA5/ERA5-Land via Open-Meteo archive API",
+        "latitude": 21.17,
+        "longitude": 72.83,
+        "timezone": "Asia/Kolkata",
+        "units": {
+          "temperature": "C",
+          "precipitation": "mm"
+        },
+        "disclaimer": "Reanalysis estimate; must be presented as a reconstruction, never as a station measurement."
+      },
+      "permitted_claims": [
+        "Report the reconstructed values exactly as retrieved.",
+        "State that the values are a model-based reanalysis estimate."
+      ],
+      "forbidden_claims": [
+        "Present values as direct station observations.",
+        "Invent conditions (wind, sky, humidity) not in the API response."
+      ],
+      "confidence": "medium (reanalysis)",
+      "retrieved_at": "2026-12-03T06:03:48.023797+00:00"
+    }
+  ]
+}
