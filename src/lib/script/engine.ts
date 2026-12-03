@@ -139,7 +139,7 @@ export async function generateScript(
   const initialScript = parseLlmOutput(rawOutput);
 
   // --- Step 2: Validate every line ---
-  const initialValidations = validateScript(initialScript, broadcast.fact_cards);
+  const initialValidations = validateScript(initialScript, broadcast.fact_cards, broadcast.target_date, broadcast.city);
 
   const finalScript: ScriptLine[] = [];
   const finalValidations = [];
@@ -183,7 +183,7 @@ export async function generateScript(
     }
 
     if (retryLine) {
-      const retryValidation = validateLine(retryLine, broadcast.fact_cards);
+      const retryValidation = validateLine(retryLine, broadcast.fact_cards, broadcast.target_date, broadcast.city);
       if (retryValidation.status === "supported") {
         finalScript.push(retryLine);
         finalValidations.push(retryValidation);

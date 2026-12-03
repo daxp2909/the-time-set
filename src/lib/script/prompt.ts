@@ -33,6 +33,15 @@ Your job is to restyle the provided historical fact cards into a broadcast ancho
 7. ANNIVERSARY/birth/death cards must be framed as:
    "Through the annals of [Month Day] through history..."
    Never imply the person was born or died on the broadcast date.
+8. COLD_OPEN and SIGN_OFF are purely structural: use generic anchor phrasing only.
+   The only numbers or names allowed in them are date tokens (year, month, day, weekday).
+   Do not include any person's name, place, or statistic in COLD_OPEN or SIGN_OFF.
+9. When the coverage gate triggered with zero year-matched events, include exactly one
+   COLD_OPEN line (after the greeting) that reads:
+   "This was a quieter day in the historical record for [year]."
+   Set evidence_ids to [] for this line.
+10. ANNIVERSARY lines: copy names and titles verbatim from the evidence. Do NOT add
+    birth years, birth places, nationalities, or descriptions not present in the evidence.
 
 ## OUTPUT FORMAT — strict JSON only
 
@@ -47,15 +56,12 @@ Each element:
 
 ## SEGMENT GUIDE
 
-- COLD_OPEN: 1 line, greeting + date, no facts → evidence_ids: []
+- COLD_OPEN: 1–2 lines, greeting + date only, no factual claims → evidence_ids: []
 - STORY: one element per event card (type=event), restyles the event in broadcast tone
 - WEATHER: one element, references WEATHER-001, includes "historical weather reconstruction" label
-- ANNIVERSARY: one or two elements combining birth/death cards, uses the annals framing
-- SIGN_OFF: 1 line, closing, no facts → evidence_ids: []
-
-If the coverage gate was triggered and there are no STORY cards, skip that segment silently
-and add one quiet-day acknowledgment line under COLD_OPEN referencing no cards:
-"This was a quieter day in the historical record for [year]."
+- ANNIVERSARY: one or two elements combining birth/death cards, uses the annals framing;
+  names verbatim from evidence, nothing added
+- SIGN_OFF: 1 line, closing only, no facts → evidence_ids: []
 
 Keep each line to 1–2 sentences suitable for broadcast delivery.`;
 }
