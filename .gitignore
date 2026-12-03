@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+.vercel
+
+# env files — secrets NEVER get committed
+.env*
+!.env.example
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+
+# NOTE: .kiro/ is intentionally NOT ignored.
+# Kiroween rules require the /.kiro directory (specs, hooks, steering) in the repo.
