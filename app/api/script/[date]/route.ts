@@ -1,7 +1,7 @@
 /**
  * GET /api/script/[date]
  *
- * Returns a validated broadcast anchor script for the given date.
+ * Returns a validated broadcast anchor script for a given date.
  *
  * Flow:
  *   1. Check .cache/scripts/{date}.json — return if hit
@@ -13,6 +13,9 @@
  * Returns 400 on invalid date format.
  * Returns 503 if Groq API key is missing (configuration error).
  * Returns 500 on retrieval or generation failure.
+ *
+ * DEPLOY PATCH (post-hackathon disclosure): cache-directory creation is
+ * fail-soft so the route also runs on read-only filesystems (e.g. Vercel).
  */
 
 import { NextRequest, NextResponse } from "next/server";
@@ -26,8 +29,13 @@ const SCRIPT_CACHE_DIR = path.join(process.cwd(), ".cache", "scripts");
 const SCRIPT_SEED_DIR = path.join(process.cwd(), "data", "scripts");
 
 function ensureScriptCacheDir(): void {
-  if (!fs.existsSync(SCRIPT_CACHE_DIR)) {
-    fs.mkdirSync(SCRIPT_CACHE_DIR, { recursive: true });
+  try {
+    if (!fs.existsSync(SCRIPT_CACHE_DIR)) {
+      fs.mkdirSync(SCRIPT_CACHE_DIR, { recursive: true });
+    }
+  } catch {
+    // Read-only filesystem (e.g. Vercel serverless): the script cache is
+    // optional — continue uncached instead of crashing the route.
   }
 }
 
