@@ -15,5 +15,11 @@ out/
 *.pem
 npm-debug.log*
 
+# API response cache (populated at runtime by retrieval module; never commit)
+.cache/
+
+# TypeScript incremental build
+*.tsbuildinfo
+
 # NOTE: .kiro/ is intentionally NOT ignored.
 # Kiroween rules require the /.kiro directory (specs, hooks, steering) in the repo.
